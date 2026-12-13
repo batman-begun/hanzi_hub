@@ -1,5 +1,7 @@
 # TỪ CẢNH / 词境 — MND-002
 
+**[Tầm nhìn và định hướng sản phẩm](PRODUCT_VISION.md)** · Trung, Nhật, Hàn, Việt · Ngôn ngữ, nghệ thuật, tĩnh tâm và văn hóa.
+
 Mandarin quote-art player. Canonical code: `batman-begun/hanzi_hub/apps/tu-canh`.
 Independent Sites producer: https://tu-canh.batmanbegun.chatgpt.site . Public access authorized by the founder on 2026-11-01. SHÙ root app and deployment are independent.
 
